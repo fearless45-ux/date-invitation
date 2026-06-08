@@ -36,7 +36,13 @@ export default function DatePlanner({
                 Pick A Place
             </h2>
 
-            <div className="grid md:grid-cols-3 gap-4">
+            <div className="
+grid
+grid-cols-1
+sm:grid-cols-2
+md:grid-cols-3
+gap-4
+">
 
                 {places.map(place => (
                     <div
@@ -45,7 +51,7 @@ export default function DatePlanner({
                         className={`p-4 rounded-xl cursor-pointer
             ${selectedPlace === place.name
                                 ? "bg-pink-500"
-                                : "bg-white text-black"
+                                : "bg-white/20 backdrop-blur-md text-white border border-white/30"
                             }`}
                     >
                         <h3>{place.name}</h3>
@@ -62,6 +68,6 @@ export default function DatePlanner({
                 Confirm ❤️
             </button>
 
-        </div>
+        </div >
     )
 }

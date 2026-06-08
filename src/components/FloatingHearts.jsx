@@ -4,7 +4,7 @@ export default function FloatingHearts() {
             {[...Array(25)].map((_, i) => (
                 <div
                     key={i}
-                    className="absolute text-pink-400 animate-bounce"
+                    className="absolute text-pink-400 animate-pulse"
                     style={{
                         left: `${Math.random() * 100}%`,
                         top: `${Math.random() * 100}%`

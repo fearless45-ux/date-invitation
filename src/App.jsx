@@ -17,22 +17,24 @@ function App() {
   return (
     <div
       className="
-      min-h-screen
-      bg-gradient-to-r
-      from-pink-500
-      via-purple-500
-      to-red-500
-      flex
-      items-center
-      justify-center
-      text-white
-      p-5
-      "
+min-h-screen
+bg-gradient-to-br
+from-pink-500
+via-purple-500
+to-red-500
+flex
+items-center
+justify-center
+text-white
+px-4
+py-8
+overflow-hidden
+"
     >
 
       <FloatingHearts />
 
-      {step >= 3 && <Confetti />}
+      {step === 4 && <Confetti />}
 
       {step === 1 &&
         <Welcome next={() => setStep(2)} />

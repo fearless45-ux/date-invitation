@@ -9,8 +9,8 @@ export default function Question({ yes }) {
 
     const moveButton = () => {
         setPosition({
-            x: Math.random() * 400 - 200,
-            y: Math.random() * 200 - 100
+            x: Math.random() * 150 - 75,
+            y: Math.random() * 100 - 50
         })
     }
 
@@ -23,13 +23,24 @@ export default function Question({ yes }) {
 
             <button
                 onClick={yes}
-                className="bg-green-500 text-white px-8 py-3 rounded-full mr-4"
+                className="
+bg-green-500
+hover:scale-110
+transition
+text-white
+px-8
+py-3
+rounded-full
+mr-4
+"
             >
                 YES ❤️
             </button>
 
             <button
                 onMouseEnter={moveButton}
+                onClick={moveButton}
+                onTouchStart={moveButton}
                 style={{
                     transform: `translate(${position.x}px,${position.y}px)`
                 }}
